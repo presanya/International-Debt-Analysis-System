@@ -96,7 +96,7 @@ Developed an interactive Streamlit application to execute the 50 SQL queries.
 
 **Streamlit Application Screenshots**
 
-Streamlit_Application_SQL_Screenshot
+Screenshot folder
 
 ### 5. Power BI – Interactive Dashboard and Data Visualization
 
@@ -111,7 +111,7 @@ Developed an interactive Power BI dashboard to visualize international debt data
 - Dashboard visualizations to understand debt patterns.
 
 **Power BI Dashboard Screenshots**
-PowerBI_Dashboard_Screenshot
+Screenshot folder
 
 ## ⭐ Key Project Highlights
 
